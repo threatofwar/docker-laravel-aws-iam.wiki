@@ -1,0 +1,10 @@
+php artisan tinker
+
+use App\Models\User;
+use Illuminate\Support\Facades\Hash;
+
+$user = User::create([
+    'name' => 'adlil',
+    'email' => 'war@war',
+    'password' => Hash::make('123123'), // Make sure to hash the password
+]);
